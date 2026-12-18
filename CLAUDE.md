@@ -5,6 +5,8 @@ The owner wants one video posted every day, fully automatically, with no review 
 ## Format (owner's rules)
 - Vertical 1080×1920, 30 fps, about 38–45 s. Flat 2D cartoon: round white heads with black outlines, dot eyes, hats, small colored jackets, stick limbs. Burned-in captions, 1–2 words at a time, Montserrat ExtraBold, white with black outline, at y≈1150 (keep faces out of that band).
 - Narration voice: Brian (`en-US-BrianNeural`, rate about +4% to +6%) for everything. Never ask which voice.
+- Engaging start is required (owner's rule): the first line must be catchy and intriguing on its own, a strange fact stated plainly (model: "This elevator has a button for a floor that doesn't exist."), shown with a striking first image. Write 3 candidate first lines and pick the strongest before generating narration.
+- Eye-catching thumbnail is required: 2–4 big words that tease the mystery (model: "NEVER PRESS **FLOOR 4**"), one yellow word, the single most intriguing image from the story, high contrast, PART badge. Check it at small size before posting.
 - Hook in the first 1–2 seconds: open on the strangest line and image. Never open with "Last time…". Every video must make sense to a first-time viewer.
 - Story shape: strange place + quirky character with a long ritual → people mock them → they never miss → "Until…" with an exact time → impossible event → cliffhanger → "Follow for part N."
 - Original background music under the voice (`music2.py`), ducked when Brian speaks.
