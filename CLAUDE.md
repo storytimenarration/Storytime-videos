@@ -1,6 +1,6 @@
 # Storytime videos: how to make and post the videos
 
-The owner wants **6 videos posted every day**, fully automatically, with no review step. A scheduled task runs 6 times a day; each run makes and schedules exactly one video. Follow this file exactly.
+The owner wants **6 videos posted every day**, fully automatically, with no review step. A scheduled task runs 6 times a day; each run makes and schedules exactly one video. Follow this file exactly. **Never ask the owner anything** (owner's rule: "I don't want you asking for permission anymore"). Make every decision yourself (story, timing, retries, fixes) and just report what you did.
 
 ## Format (owner's rules)
 - Vertical 1080×1920, 30 fps, about 38–45 s. Flat 2D cartoon: round white heads with black outlines, dot eyes, hats, small colored jackets, stick limbs. Burned-in captions, 1–2 words at a time, Montserrat ExtraBold, white with black outline, at y≈1150 (keep faces out of that band).
