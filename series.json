@@ -32,6 +32,14 @@
    "next_part": 3,
    "status": "open",
    "where_it_left_off": "Part 2: Lila (yellow coat) found doors marked LILA and PERCY side by side. She took Percy's cap through his open door into the same lobby in June 1991, where young Percy (red coat, no mustache) was polishing the brass 4 button. He warned: 'If the elevator closes, you can never go back.' The elevator doors began to slide shut behind her, and back in the hallway the LILA door creaked open, glowing blue."
+  },
+  {
+   "id": "snowman",
+   "title": "The Snowman",
+   "parts_posted": 1,
+   "next_part": 2,
+   "status": "open",
+   "where_it_left_off": "Part 1: In Dry Creek, the hottest town in the state, old Walt (sun hat, white beard, blue coat) packed a snowman (red scarf, carrot nose) with ice every dawn for 41 summers, whispering 'not yet'. Thursday 3:15 PM, 115 degrees: the snowman was gone, leaving a puddle, its scarf and wet footprints heading toward the snowy mountains. Walt smiled: 'Finally.' Final shot: the snowman waving from a mountain peak at night."
   }
  ],
  "posted": [
@@ -66,6 +74,10 @@
   {
    "file": "videos/08_the_elevator_part2.mp4",
    "date": "2026-12-17"
+  },
+  {
+   "file": "videos/09_the_snowman_part1.mp4",
+   "date": "2026-12-18"
   }
  ]
 }

@@ -492,5 +492,75 @@
     "Follow for part 3."
    ]
   ]
+ },
+ "snowman": {
+  "voice": "en-US-BrianNeural",
+  "rate": "+5%",
+  "sentences": [
+   [
+    "open",
+    "This snowman hasn't melted in forty-one summers."
+   ],
+   [
+    "town",
+    "It stands in the middle of Dry Creek, the hottest town in the state."
+   ],
+   [
+    "walt",
+    "Every morning at dawn, an old man named Walt packs it with fresh ice."
+   ],
+   [
+    "scarf",
+    "He fixes its scarf, straightens its carrot nose, and whispers: not yet."
+   ],
+   [
+    "laugh",
+    "The whole town thinks he's lost his mind."
+   ],
+   [
+    "kids",
+    "Kids pelt it with water balloons. Tourists line up for selfies."
+   ],
+   [
+    "never",
+    "But Walt has never missed a single morning."
+   ],
+   [
+    "heat",
+    "Not during the great heat wave."
+   ],
+   [
+    "bday",
+    "Not even on his ninetieth birthday."
+   ],
+   [
+    "until",
+    "Until last Thursday, at 3:15 in the afternoon."
+   ],
+   [
+    "temp",
+    "The thermometer hit a hundred and fifteen degrees."
+   ],
+   [
+    "run",
+    "Walt ran to the square with his last bag of ice."
+   ],
+   [
+    "gone",
+    "But the snowman was gone."
+   ],
+   [
+    "prints",
+    "Just a trail of wet footprints, heading toward the mountains."
+   ],
+   [
+    "smile",
+    "Walt looked at them, and smiled. Finally."
+   ],
+   [
+    "follow",
+    "Follow for part 2."
+   ]
+  ]
  }
 }
