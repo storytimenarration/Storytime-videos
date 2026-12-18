@@ -1,19 +1,67 @@
 {
-  "note": "Story series and their parts. 'next_part' is the next part to make. Status 'open' = ends on a cliffhanger, needs another part.",
-  "series": [
-    {"id": "lighthouse", "title": "Desert Lighthouse", "parts_posted": 2, "next_part": 3, "status": "open",
-     "where_it_left_off": "Gus's sister Margaret arrived on a ship that sails on sand (the sea dried up). She points behind her: hundreds of ship lights are coming over the dunes."},
-    {"id": "mailbox", "title": "The Mailbox", "parts_posted": 2, "next_part": 3, "status": "open",
-     "where_it_left_off": "Otto obeyed a letter from his future self and survived a storm that smashed every boat in the harbor. A second letter at home says: 'Good. You listened. Now we can talk.'"},
-    {"id": "bakery", "title": "The Midnight Loaf", "parts_posted": 2, "next_part": 3, "status": "open",
-     "where_it_left_off": "The bread thief is a brown-furred mother yeti with a baby; Rosa let them warm up by the oven. Next morning's note: 'Thank you. We will bring the others.' Yetis are coming down the mountain."}
-  ],
-  "posted": [
-    {"file": "videos/01_desert_lighthouse_part1.mp4", "date": "2026-12-18"},
-    {"file": "videos/02_the_mailbox_part1.mp4", "date": "2026-12-19"},
-    {"file": "videos/03_the_midnight_loaf_part1.mp4", "date": "2026-12-20"},
-    {"file": "videos/04_desert_lighthouse_part2.mp4", "date": "2026-12-21"},
-    {"file": "videos/05_the_mailbox_part2.mp4", "date": "2026-12-22"},
-    {"file": "videos/06_the_midnight_loaf_part2.mp4", "date": "2026-12-23"}
-  ]
+ "note": "Story series and their parts. 'next_part' is the next part to make. Status 'open' = ends on a cliffhanger, needs another part.",
+ "series": [
+  {
+   "id": "lighthouse",
+   "title": "Desert Lighthouse",
+   "parts_posted": 2,
+   "next_part": 3,
+   "status": "open",
+   "where_it_left_off": "Gus's sister Margaret arrived on a ship that sails on sand (the sea dried up). She points behind her: hundreds of ship lights are coming over the dunes."
+  },
+  {
+   "id": "mailbox",
+   "title": "The Mailbox",
+   "parts_posted": 2,
+   "next_part": 3,
+   "status": "open",
+   "where_it_left_off": "Otto obeyed a letter from his future self and survived a storm that smashed every boat in the harbor. A second letter at home says: 'Good. You listened. Now we can talk.'"
+  },
+  {
+   "id": "bakery",
+   "title": "The Midnight Loaf",
+   "parts_posted": 2,
+   "next_part": 3,
+   "status": "open",
+   "where_it_left_off": "The bread thief is a brown-furred mother yeti with a baby; Rosa let them warm up by the oven. Next morning's note: 'Thank you. We will bring the others.' Yetis are coming down the mountain."
+  },
+  {
+   "id": "elevator",
+   "title": "The Elevator",
+   "parts_posted": 1,
+   "next_part": 2,
+   "status": "open",
+   "where_it_left_off": "Percy, an elevator man, guarded a brass '4' button for 33 years in a 3-floor building. At 4:44 a little girl pressed it; the elevator went up to an endless hallway of doors with names on them, and the door marked PERCY was already open. Percy's cap lies on the hallway floor."
+  }
+ ],
+ "posted": [
+  {
+   "file": "videos/01_desert_lighthouse_part1.mp4",
+   "date": "2026-12-18"
+  },
+  {
+   "file": "videos/02_the_mailbox_part1.mp4",
+   "date": "2026-12-19"
+  },
+  {
+   "file": "videos/03_the_midnight_loaf_part1.mp4",
+   "date": "2026-12-20"
+  },
+  {
+   "file": "videos/04_desert_lighthouse_part2.mp4",
+   "date": "2026-12-21"
+  },
+  {
+   "file": "videos/05_the_mailbox_part2.mp4",
+   "date": "2026-12-22"
+  },
+  {
+   "file": "videos/06_the_midnight_loaf_part2.mp4",
+   "date": "2026-12-23"
+  },
+  {
+   "file": "videos/07_the_elevator_part1.mp4",
+   "date": "2026-12-24"
+  }
+ ]
 }

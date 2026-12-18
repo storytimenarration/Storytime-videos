@@ -352,5 +352,83 @@
     "Follow for part 3."
    ]
   ]
+ },
+ "elevator": {
+  "voice": "en-US-BrianNeural",
+  "rate": "+5%",
+  "sentences": [
+   [
+    "open",
+    "This elevator has a button for a floor that doesn't exist."
+   ],
+   [
+    "building",
+    "The building only has three floors. But there it is: a little brass button marked 4."
+   ],
+   [
+    "percy",
+    "For 33 years, an elevator man named Percy has guarded it."
+   ],
+   [
+    "rule",
+    "Every day, he tells every rider the same thing: Never press four."
+   ],
+   [
+    "tenants",
+    "The tenants think he's lost his marbles."
+   ],
+   [
+    "kids",
+    "Kids dare each other to sneak in and push it."
+   ],
+   [
+    "landlord",
+    "The landlord once pried the button off. The next morning, it was back."
+   ],
+   [
+    "never",
+    "But Percy never leaves his post."
+   ],
+   [
+    "holiday",
+    "Not on holidays."
+   ],
+   [
+    "sick",
+    "Not when he's sick."
+   ],
+   [
+    "blackout",
+    "Not even the night the whole city lost power."
+   ],
+   [
+    "until",
+    "Until yesterday."
+   ],
+   [
+    "clock",
+    "At exactly four forty-four, a little girl slipped past him... and pressed it."
+   ],
+   [
+    "up",
+    "The elevator went up."
+   ],
+   [
+    "hall",
+    "The doors opened onto a hallway that went on forever."
+   ],
+   [
+    "names",
+    "Every door had a name on it."
+   ],
+   [
+    "percydoor",
+    "And the one marked Percy... was already open."
+   ],
+   [
+    "follow",
+    "Follow for part 2."
+   ]
+  ]
  }
 }
