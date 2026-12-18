@@ -430,5 +430,67 @@
     "Follow for part 2."
    ]
   ]
+ },
+ "elevator2": {
+  "voice": "en-US-BrianNeural",
+  "rate": "+5%",
+  "sentences": [
+   [
+    "open",
+    "On a floor that doesn't exist, there's a door with your name on it."
+   ],
+   [
+    "lila",
+    "Lila found hers, right next to Percy's."
+   ],
+   [
+    "percy",
+    "Percy is the elevator man who guarded the brass four for thirty-three years."
+   ],
+   [
+    "cap",
+    "Now his cap lay on the hallway floor, and his door stood wide open."
+   ],
+   [
+    "step",
+    "Lila picked up the cap and stepped inside."
+   ],
+   [
+    "inside",
+    "Inside was the lobby of her own building. But everything was brand new."
+   ],
+   [
+    "calendar",
+    "The calendar on the wall said 1991."
+   ],
+   [
+    "young",
+    "A young man in a red cap was polishing a brass button marked four."
+   ],
+   [
+    "him",
+    "It was Percy, thirty-three years younger."
+   ],
+   [
+    "look",
+    "He saw the cap in her hands and went pale."
+   ],
+   [
+    "warn",
+    "He whispered: if the elevator closes, you can never go back."
+   ],
+   [
+    "behind",
+    "Behind her, the elevator doors began to slide shut."
+   ],
+   [
+    "hers",
+    "And across the hall, the door with her name on it creaked open."
+   ],
+   [
+    "follow",
+    "Follow for part 3."
+   ]
+  ]
  }
 }

@@ -40,3 +40,8 @@ Rosa baked two loaves and waited by the window. At 3:33 AM, the furry hand came 
 Part 1 is on my page. Follow for Part 3. They're bringing the others. 🏔️
 
 #storytime #animation #mystery #shortstory #bakery #yeti #animatedstory #cliffhanger #part2 #fyp
+
+## 08 The Elevator, Part 2
+On a floor that doesn't exist, there's a door with your name on it. Lila just walked through Percy's… and into 1991. 🛗🚪
+Would you open the door with YOUR name on it? Follow for Part 3!
+#storytime #animation #mystery #shortstory #elevator #creepy #cartoon #fyp
