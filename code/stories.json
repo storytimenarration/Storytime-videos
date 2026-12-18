@@ -1,0 +1,356 @@
+{
+ "mailbox": {
+  "voice": "en-US-BrianNeural",
+  "rate": "+4%",
+  "sentences": [
+   [
+    "open",
+    "There's a mailbox on a rock in the middle of the ocean."
+   ],
+   [
+    "open2",
+    "No houses. No people. Just the mailbox."
+   ],
+   [
+    "row",
+    "And every morning for 22 years, a mailman named Otto rows out to check it."
+   ],
+   [
+    "empty",
+    "It's always empty."
+   ],
+   [
+    "junk",
+    "Not a postcard. Not a bill. Not even junk mail."
+   ],
+   [
+    "note",
+    "He writes it down in a little notebook. Checked. Empty. Rowed home."
+   ],
+   [
+    "laugh",
+    "The fishermen laugh at him."
+   ],
+   [
+    "wife",
+    "His wife says he's wasting his life."
+   ],
+   [
+    "gulls",
+    "Even the seagulls seem to judge him."
+   ],
+   [
+    "never",
+    "But Otto never skips a day."
+   ],
+   [
+    "fog",
+    "Not in fog."
+   ],
+   [
+    "snow",
+    "Not in snow."
+   ],
+   [
+    "leak",
+    "Not even the morning his boat sprang a leak halfway there."
+   ],
+   [
+    "until",
+    "Then, last Monday,"
+   ],
+   [
+    "open3",
+    "he opened the little door..."
+   ],
+   [
+    "letter",
+    "and there was a letter inside."
+   ],
+   [
+    "addr",
+    "It was addressed to him."
+   ],
+   [
+    "hand",
+    "In his own handwriting."
+   ],
+   [
+    "post",
+    "And the postmark... was dated tomorrow."
+   ],
+   [
+    "follow",
+    "Follow for part 2."
+   ]
+  ]
+ },
+ "bakery": {
+  "voice": "en-US-BrianNeural",
+  "rate": "+4%",
+  "sentences": [
+   [
+    "open",
+    "In a tiny town at the top of a snowy mountain, there's a bakery with only one customer."
+   ],
+   [
+    "sill",
+    "Every night at midnight, the baker, Rosa, leaves a single loaf of bread on the windowsill."
+   ],
+   [
+    "gone",
+    "And every morning, it's gone."
+   ],
+   [
+    "clues",
+    "No footprints. No crumbs. Nothing."
+   ],
+   [
+    "years",
+    "She's done this for 19 years."
+   ],
+   [
+    "fox",
+    "The town thinks it's foxes."
+   ],
+   [
+    "bro",
+    "Her brother thinks it's a prank."
+   ],
+   [
+    "rude",
+    "Rosa thinks it's rude that nobody ever says thank you."
+   ],
+   [
+    "hide",
+    "So last night, she hid behind the counter and waited."
+   ],
+   [
+    "clock",
+    "At exactly 3:33 in the morning,"
+   ],
+   [
+    "creak",
+    "the window creaked open..."
+   ],
+   [
+    "paw",
+    "and a giant, furry hand reached in,"
+   ],
+   [
+    "took",
+    "took the bread..."
+   ],
+   [
+    "note",
+    "and left a note."
+   ],
+   [
+    "says",
+    "It said: Tomorrow... make two."
+   ],
+   [
+    "follow",
+    "Follow for part 2."
+   ]
+  ]
+ },
+ "lighthouse2": {
+  "voice": "en-US-BrianNeural",
+  "rate": "+6%",
+  "sentences": [
+   [
+    "recap",
+    "A ship just sailed out of the desert... and parked at Gus's lighthouse."
+   ],
+   [
+    "stop",
+    "It stopped just inches from the door."
+   ],
+   [
+    "sand",
+    "Sand poured off its hull like water."
+   ],
+   [
+    "ladder",
+    "A rope ladder dropped down..."
+   ],
+   [
+    "woman",
+    "and an old woman climbed out, wearing a captain's hat."
+   ],
+   [
+    "says",
+    "She looked up at Gus and said: You kept the light on."
+   ],
+   [
+    "voice",
+    "Gus nearly dropped his logbook. He knew that voice."
+   ],
+   [
+    "sister",
+    "31 years ago, his sister Margaret sailed out to sea and never came back."
+   ],
+   [
+    "town",
+    "The town said her ship sank."
+   ],
+   [
+    "believe",
+    "Gus never believed them. That's why he never let the light go out."
+   ],
+   [
+    "smile",
+    "Margaret smiled and said: The sea didn't take us, Gus. It dried up. We've been sailing on sand ever since."
+   ],
+   [
+    "point",
+    "Then she pointed behind her."
+   ],
+   [
+    "lights",
+    "Out in the dark, hundreds of ship lights were coming over the dunes."
+   ],
+   [
+    "follow",
+    "Follow for part 3."
+   ]
+  ]
+ },
+ "mailbox2": {
+  "voice": "en-US-BrianNeural",
+  "rate": "+6%",
+  "sentences": [
+   [
+    "recap",
+    "Otto just got a letter from himself... postmarked tomorrow."
+   ],
+   [
+    "open",
+    "His hands shook as he opened it."
+   ],
+   [
+    "letter",
+    "It said: Otto. Don't row home today. Stay at the rock until sunset. Trust me."
+   ],
+   [
+    "signed",
+    "It was signed... Otto."
+   ],
+   [
+    "sky",
+    "He looked up. Not a single cloud."
+   ],
+   [
+    "sit",
+    "So he sat on the rock, feeling ridiculous."
+   ],
+   [
+    "noon",
+    "At noon, the fishermen rowed past, laughing louder than ever."
+   ],
+   [
+    "wind",
+    "At three, the wind picked up."
+   ],
+   [
+    "black",
+    "At four, the sky turned black."
+   ],
+   [
+    "storm",
+    "And at five, the biggest storm in sixty years slammed into the harbor."
+   ],
+   [
+    "cave",
+    "Otto squeezed into a little cave under the rock and waited."
+   ],
+   [
+    "home",
+    "At sunset, he rowed home, soaking wet."
+   ],
+   [
+    "wreck",
+    "Every boat in the harbor had been smashed to pieces."
+   ],
+   [
+    "second",
+    "And in his mailbox at home, there was a second letter."
+   ],
+   [
+    "good",
+    "It said: Good. You listened. Now we can talk."
+   ],
+   [
+    "follow",
+    "Follow for part 3."
+   ]
+  ]
+ },
+ "bakery2": {
+  "voice": "en-US-BrianNeural",
+  "rate": "+6%",
+  "sentences": [
+   [
+    "recap",
+    "For 19 years, something stole Rosa's bread. Then it left a note: Tomorrow, make two."
+   ],
+   [
+    "bake",
+    "So Rosa baked two loaves. Her very best."
+   ],
+   [
+    "clock",
+    "At 3:33, the window creaked open again."
+   ],
+   [
+    "nohide",
+    "But this time, Rosa didn't hide."
+   ],
+   [
+    "who",
+    "She said: Who are you?"
+   ],
+   [
+    "froze",
+    "The hand froze."
+   ],
+   [
+    "face",
+    "Then a huge face filled the window. Giant eyes. A big wet nose. Fur full of snow."
+   ],
+   [
+    "yeti",
+    "It was a yeti."
+   ],
+   [
+    "baby",
+    "And in her arms was a tiny baby yeti, shivering in the cold."
+   ],
+   [
+    "point",
+    "The yeti pointed at the bread... then at the baby."
+   ],
+   [
+    "mother",
+    "For 19 years, Rosa hadn't been feeding a thief. She'd been feeding a mother."
+   ],
+   [
+    "oven",
+    "So Rosa opened the door and let them sit by the warm oven."
+   ],
+   [
+    "note",
+    "The next morning, there was another note on the sill."
+   ],
+   [
+    "says",
+    "It said: Thank you. We will bring the others."
+   ],
+   [
+    "follow",
+    "Follow for part 3."
+   ]
+  ]
+ }
+}
