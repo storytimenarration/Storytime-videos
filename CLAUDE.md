@@ -1,6 +1,6 @@
-# Storytime videos: how to make and post the daily video
+# Storytime videos: how to make and post the videos
 
-The owner wants one video posted every day, fully automatically, with no review step. Follow this file exactly.
+The owner wants **6 videos posted every day**, fully automatically, with no review step. A scheduled task runs 6 times a day; each run makes and schedules exactly one video. Follow this file exactly.
 
 ## Format (owner's rules)
 - Vertical 1080×1920, 30 fps, about 38–45 s. Flat 2D cartoon: round white heads with black outlines, dot eyes, hats, small colored jackets, stick limbs. Burned-in captions, 1–2 words at a time, Montserrat ExtraBold, white with black outline, at y≈1150 (keep faces out of that band).
@@ -13,7 +13,14 @@ The owner wants one video posted every day, fully automatically, with no review 
 - Stories, characters and art must be original, never a recreation of an existing show, game or film.
 
 ## What to make each day
-Read `series.json`. Alternate: if the last posted video was a new Part 1, continue an open series (the one whose last part is oldest); otherwise start a brand-new story (Part 1). Keep at most 4 series open; if 4 are open, continue one instead of starting a new one. When a series reaches Part 3 or 4, it may end on a satisfying resolution (status "done").
+Owner's rule: 6 videos a day, mixing Parts 1, 2 and 3, with **three brand-new story plots every day**. Keep the original flat 2D cartoon style (no 3D, brick or crayon styles).
+
+Each run makes one video. Read `series.json`:
+- If the last posted video was a new Part 1, make a continuation; otherwise start a brand-new story (Part 1). So the day alternates new, continuation, new, … = 3 new plots + 3 continuations.
+- A continuation takes the open series whose last part is oldest and makes its `next_part` (Part 2 or Part 3), cold-opening on its hook (no "Last time…").
+- Part 3 always ends the story on a satisfying resolution with a small final twist (status "done"; end on "Follow for more stories.").
+- Part 2 ends on a cliffhanger for Part 3 only if, after this video, 6 or fewer series are open; otherwise Part 2 resolves the story (status "done"). This keeps the backlog from growing.
+- Every new plot must be different from all earlier stories in `series.json` (new place, new character, new ritual).
 
 ## Pipeline (run from `code/`, after `../setup.sh`)
 1. Add the story to `stories.json`: `{"voice":"en-US-BrianNeural","rate":"+5%","sentences":[[scene_id, sentence], ...]}`. Keep about 14–18 sentences.
@@ -23,8 +30,8 @@ Read `series.json`. Alternate: if the last posted video was a new Part 1, contin
 5. Write `<story>/music.json`: `{"tension": <start of the "Until…" sentence - 0.2>, "hit": <time of the reveal word>, "hits2": [optional], "resolve": <start of the follow sentence - 0.1>, "seed": <int>}` using times from `timeline.json`.
 6. `./build.sh <story> ../videos/NN_<name>.mp4`: renders, makes music, mixes, writes the final mp4. Sample a few frames of the result to check it.
 7. Thumbnail (vertical 1080×1920, big title with one yellow word, "PART N" badge): adapt `thumb2v.js` and save to `../thumbnails/NN_<name>.png`.
-8. Update `series.json`, then commit and push to `main` (`git push -u origin main`).
-9. Schedule with the Metricool connector (`createScheduledPost`, blogId `9021071`, timezone America/Los_Angeles) for 16:00 on the first day after the last scheduled post (check `getScheduledPosts`). Providers youtube + tiktok. media = `https://raw.githubusercontent.com/storytimenarration/storytime-videos/main/videos/NN_<name>.mp4` (check it returns HTTP 200 first). youtubeData: title, type "short", privacy "public", category "FILM_ANIMATION", madeForKids false, isAiGeneratedContent false, tags. tiktokData: title, privacyOption "PUBLIC_TO_EVERYONE", isAigc true. Text: 1–2 teaser sentences that don't spoil the twist, a question or "Follow for Part N", then hashtags (#storytime #animation #mystery #shortstory … #fyp). Do not send videoThumbnailUrl.
+8. Update `series.json`, then commit and push to `main` (`git pull --rebase origin main` first, then `git push -u origin main`).
+9. Schedule with the Metricool connector (`createScheduledPost`, blogId `9021071`, timezone America/Los_Angeles). Daily slots: 07:00, 10:00, 13:00, 16:00, 19:00, 22:00. Call `getScheduledPosts` for the next 7 days and use the earliest slot that is at least 90 minutes from now and has no post yet (never two posts in one slot). Providers youtube + tiktok. media = `https://raw.githubusercontent.com/storytimenarration/storytime-videos/main/videos/NN_<name>.mp4` (check it returns HTTP 200 first). youtubeData: title, type "short", privacy "public", category "FILM_ANIMATION", madeForKids false, isAiGeneratedContent false, tags. tiktokData: title, privacyOption "PUBLIC_TO_EVERYONE", isAigc true. Text: 1–2 teaser sentences that don't spoil the twist, a question or "Follow for Part N", then hashtags (#storytime #animation #mystery #shortstory … #fyp). Do not send videoThumbnailUrl.
 10. Add the new file and date to `posted` in `series.json`, commit and push.
 
 If anything fails (render error, Metricool error, push rejected), do not post a broken video. Leave the queue as it is and report what failed.
